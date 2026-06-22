@@ -10,10 +10,10 @@ warnings.filterwarnings('ignore')
 st.set_page_config(layout="wide")
 st.header("📚 AI Book Recommender System")
 
-model = pickle.load(open('artifacts/model.pkl', 'rb'))
-book_names = pickle.load(open('artifacts/book_names.pkl', 'rb'))
-final_data = pickle.load(open('artifacts/final_data.pkl', 'rb'))
-book_pivot = pickle.load(open('artifacts/book_pivot.pkl', 'rb'))
+model = pickle.load(open('model.pkl', 'rb'))
+book_names = pickle.load(open('book_names.pkl', 'rb'))
+final_data = pickle.load(open('final_data.pkl', 'rb'))
+book_pivot = pickle.load(open('book_pivot.pkl', 'rb'))
 
 # --- OUR UPGRADED IMAGE FETCHER ---
 def fetch_poster(title):
